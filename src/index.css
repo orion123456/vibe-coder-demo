@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --color-apple-blue: #0071e3;
+  --color-apple-blue-hover: #0077ed;
+  --color-apple-gray: #1d1d1f;
+  --color-apple-light: #f5f5f7;
+  --color-apple-dark: #000000;
+  --color-apple-card: #161617;
+  --color-apple-border: #424245;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-apple-dark);
+  color: white;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.initially-hidden {
+  opacity: 0;
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.8s ease-out forwards !important;
+}
+
+.hero-anim-1 { opacity: 0; animation: fade-in-up 0.8s ease-out 0.1s forwards; }
+.hero-anim-2 { opacity: 0; animation: fade-in-up 0.8s ease-out 0.2s forwards; }
+.hero-anim-3 { opacity: 0; animation: fade-in-up 0.8s ease-out 0.3s forwards; }
+.hero-anim-4 { opacity: 0; animation: fade-in-up 0.8s ease-out 0.4s forwards; }
+.hero-anim-5 { opacity: 0; animation: fade-in-up 0.8s ease-out 0.5s forwards; }
